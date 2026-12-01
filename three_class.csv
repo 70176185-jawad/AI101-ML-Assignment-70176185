@@ -1,0 +1,3 @@
+Approach,accuracy,macro_f1,weighted_f1,ordinal_mae,recall_0,recall_1,recall_2
+Trained directly on 3 classes,0.8193,0.6545,0.8319,0.2049,0.5944,0.5613,0.8915
+"5-class model, predictions collapsed",0.8207,0.6355,0.827,0.2087,0.5915,0.4505,0.9118
