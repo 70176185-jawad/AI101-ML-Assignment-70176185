@@ -1,0 +1,17 @@
+model,class_weight,params,val_macro_f1
+LogReg,none,{'C': 0.1},0.2279
+LogReg,none,{'C': 1},0.4154
+LogReg,none,{'C': 10},0.4585
+LogReg,balanced,{'C': 0.1},0.4463
+LogReg,balanced,{'C': 1},0.493
+LogReg,balanced,{'C': 10},0.4671
+LinearSVM,none,{'C': 0.01},0.1861
+LinearSVM,none,{'C': 0.1},0.3896
+LinearSVM,none,{'C': 1},0.4469
+LinearSVM,balanced,{'C': 0.01},0.4294
+LinearSVM,balanced,{'C': 0.1},0.4888
+LinearSVM,balanced,{'C': 1},0.4641
+LightGBM,none,{'num_leaves': 15},0.4545
+LightGBM,none,{'num_leaves': 31},0.4322
+LightGBM,balanced,{'num_leaves': 15},0.4568
+LightGBM,balanced,{'num_leaves': 31},0.4605
