@@ -1,0 +1,7 @@
+Model,Decoding,BLEU-1,BLEU-2,BLEU-3,BLEU-4,distinct_words,avg_len
+Model 1 (ResNet-50),greedy,0.553,0.3803,0.2499,0.1629,235,11.1705
+Model 1 (ResNet-50),beam3,0.5861,0.4089,0.2803,0.1917,255,11.1237
+Model 1 (ResNet-50),beam5,0.5891,0.412,0.2839,0.1953,242,11.0532
+Model 2 (EfficientNet-B0),greedy,0.5645,0.3867,0.2555,0.1679,233,10.9148
+Model 2 (EfficientNet-B0),beam3,0.5829,0.4044,0.2759,0.1871,244,10.9872
+Model 2 (EfficientNet-B0),beam5,0.5853,0.4055,0.2763,0.1876,253,10.8698
